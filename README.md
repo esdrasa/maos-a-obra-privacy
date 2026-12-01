@@ -2,10 +2,6 @@
 
 Página estática com a Política de Privacidade oficial do aplicativo Android **Mãos à Obra** (`com.maosaobra.app`), pronta para publicação no **GitHub Pages** e cadastro no **Google Play Console**.
 
-## Antes de publicar (1 ajuste rápido)
-
-Abra o arquivo `index.html`, vá até a seção **9. Contato** (próximo ao final) e substitua `SEU_EMAIL_DE_SUPORTE@exemplo.com` pelo e-mail de suporte que você cadastrou na sua conta do Google Play Console.
-
 ## Como subir para o GitHub Pages
 
 1. Crie um repositório **público** no GitHub chamado **`maos-a-obra-privacy`** (em `https://github.com/new`).
