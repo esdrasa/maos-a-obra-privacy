@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Mãos à Obra</title>
+  <meta name="description" content="Política de Privacidade do aplicativo Android Mãos à Obra (com.maosaobra.app)." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='24' fill='%23C4552D'/%3E%3Cpath fill='%23FFF8F3' d='M54,24 L22,50 L28,50 L28,80 L80,80 L80,50 L86,50 Z'/%3E%3Cpath fill='%23C4552D' d='M34,54h16v6h-16zM54,54h20v6h-20zM34,63h12v6h-12zM50,63h24v6h-24zM48,72h12v8h-12z'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --primary: #C4552D;
+      --primary-dark: #9C3A1C;
+      --primary-soft: #FFDBD0;
+      --primary-on-soft: #3A0B00;
+      --secondary: #2E5B7C;
+      --secondary-soft: #D2E5F5;
+      --secondary-on-soft: #0A2538;
+      --moss: #2F7D4E;
+      --moss-soft: #C8F0D6;
+      --moss-on-soft: #072A15;
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-variant: #F2EBE3;
+      --text: #201A17;
+      --muted: #5C524B;
+      --outline: #D8CCC2;
+      --shadow: 0 10px 30px rgba(32, 26, 23, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #FFB49A;
+        --primary-dark: #FF8E67;
+        --primary-soft: #5D1900;
+        --primary-on-soft: #FFEDE6;
+        --secondary: #9CCAED;
+        --secondary-soft: #174566;
+        --secondary-on-soft: #D2E5F5;
+        --moss: #8ED9A8;
+        --moss-soft: #175531;
+        --moss-on-soft: #C8F0D6;
+        --bg: #171311;
+        --surface: #221C19;
+        --surface-variant: #302824;
+        --text: #F3ECE6;
+        --muted: #C9BDB5;
+        --outline: #4B3F39;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(135deg, #C4552D 0%, #8E3416 100%);
+      color: #FFF8F3;
+      padding: 48px 20px 44px;
+    }
+
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .app-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+      border: 2px solid rgba(255, 248, 243, 0.25);
+    }
+
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 1rem;
+    }
+
+    .meta-badges {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: rgba(255, 248, 243, 0.18);
+      color: #FFF8F3;
+    }
+
+    main {
+      max-width: 820px;
+      margin: -20px auto 56px;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      border-radius: 20px;
+      padding: 28px 30px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .summary-box {
+      background: var(--moss-soft);
+      color: var(--moss-on-soft);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 24px;
+    }
+
+    .summary-box strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1.02rem;
+    }
+
+    .summary-box ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .summary-box li {
+      margin-bottom: 4px;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.24rem;
+      color: var(--primary);
+      border-bottom: 1px solid var(--outline);
+      padding-bottom: 6px;
+    }
+
+    h2:first-of-type {
+      margin-top: 4px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      background: var(--surface-variant);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+
+    a {
+      color: var(--secondary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .info-note {
+      background: var(--secondary-soft);
+      color: var(--secondary-on-soft);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0 18px;
+      font-size: 0.95rem;
+    }
+
+    .contact-box {
+      background: var(--surface-variant);
+      border: 1px solid var(--outline);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 8px 20px 36px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 22px 18px;
+      }
+      header {
+        padding: 36px 16px 38px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="app-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="72" height="72">
+          <rect width="108" height="108" fill="#C4552D" />
+          <path fill="#FFF8F3" d="M54,24 L22,50 L28,50 L28,80 L80,80 L80,50 L86,50 Z" />
+          <path fill="#C4552D" d="M34,54h16v6h-16zM54,54h20v6h-20zM34,63h12v6h-12zM50,63h24v6h-24zM48,72h12v8h-12z" />
+        </svg>
+      </div>
+      <div>
+        <h1>Política de Privacidade</h1>
+        <p class="subtitle">Aplicativo <strong>Mãos à Obra</strong> (<code>com.maosaobra.app</code>)</p>
+        <div class="meta-badges">
+          <span class="badge">100% Offline-First</span>
+          <span class="badge">Sem Login</span>
+          <span class="badge">Sem Anúncios</span>
+          <span class="badge">Vigência: 30/11/2026</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="card">
+      <div class="summary-box">
+        <strong>Resumo rápido</strong>
+        <ul>
+          <li>O <strong>Mãos à Obra</strong> não exige cadastro nem login e <strong>não coleta, vende ou compartilha</strong> seus dados pessoais com servidores próprios.</li>
+          <li>Suas obras, despesas, materiais, prestadores e fotos ficam salvos <strong>localmente no seu dispositivo</strong>.</li>
+          <li>Plantas baixas (PDF ou imagem) enviadas em <em>Orçar pela Planta</em> são lidas <strong>100% offline em memória</strong> e não são gravadas em disco nem enviadas para a nuvem.</li>
+        </ul>
+      </div>
+
+      <h2>1. Introdução</h2>
+      <p>
+        Esta Política de Privacidade descreve como o aplicativo Android <strong>Mãos à Obra</strong>
+        (pacote <code>com.maosaobra.app</code>) trata as informações inseridas pelo usuário. O aplicativo foi
+        projetado com arquitetura <em>offline-first</em>, priorizando sua privacidade e mantendo você no controle
+        integral dos seus dados, em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)
+        e com as políticas da Google Play Store.
+      </p>
+
+      <h2>2. Dados que NÃO coletamos</h2>
+      <p>O desenvolvedor do <strong>Mãos à Obra</strong> não opera servidores externos e <strong>não coleta</strong>:</p>
+      <ul>
+        <li>Nome, e-mail, CPF, telefone ou dados de conta/autenticação;</li>
+        <li>Localização geográfica (GPS);</li>
+        <li>Lista de contatos do aparelho, histórico de chamadas ou mensagens;</li>
+        <li>Identificadores de publicidade (<code>AD_ID</code>) — o aplicativo não exibe anúncios;</li>
+        <li>Projetos, valores de orçamento, despesas, notas ou fotografias registradas no app.</li>
+      </ul>
+
+      <h2>3. Armazenamento Local e Backup do Android</h2>
+      <p>
+        Todas as informações que você registra no aplicativo — projetos de construção ou reforma, etapas, tarefas,
+        despesas, lista de materiais, prestadores de serviço e fotos importadas (fotos por etapa e Álbum de Referências)
+        — são armazenadas exclusivamente no armazenamento interno privado do seu dispositivo (banco de dados local SQLite/Room
+        e diretórios internos do aplicativo).
+      </p>
+      <p>
+        Caso o recurso de <strong>Backup do Android</strong> ou <strong>Transferência entre dispositivos</strong> esteja
+        ativado nas configurações do seu smartphone, o próprio sistema Android poderá incluir o banco de dados e as fotos
+        do aplicativo na sua cópia de segurança pessoal da conta Google, sujeita às configurações de privacidade e
+        criptografia do seu dispositivo.
+      </p>
+
+      <h2>4. Leitura de Plantas Baixas (Orçar pela Planta) e Google ML Kit</h2>
+      <p>
+        Na funcionalidade <strong>Orçar pela Planta (Beta)</strong>, você pode selecionar um arquivo PDF ou imagem de
+        planta baixa para estimar cômodos e áreas (m²). O processamento ocorre <strong>100% no dispositivo</strong>,
+        exclusivamente em memória RAM, utilizando o motor embutido do <strong>Google ML Kit Text Recognition</strong>.
+        O arquivo selecionado não é copiado para o armazenamento do aplicativo nem enviado a servidores externos.
+      </p>
+      <div class="info-note">
+        <strong>Transparência sobre bibliotecas de terceiros:</strong> O SDK embutido do Google ML Kit
+        (<code>com.google.mlkit:text-recognition</code>) inclui as permissões técnicas <code>INTERNET</code> e
+        <code>ACCESS_NETWORK_STATE</code> exclusivamente para eventuais métricas técnicas anônimas de desempenho e
+        diagnóstico do próprio SDK do Google (como latência e códigos de erro da biblioteca), sem envio de imagens,
+        PDFs, textos reconhecidos ou qualquer dado pessoal. Para mais informações, consulte a
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>
+        e os
+        <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">Termos do Google ML Kit</a>.
+      </div>
+
+      <h2>5. Acesso a Fotos, Arquivos e Ações Externas</h2>
+      <ul>
+        <li>
+          <strong>Seleção de fotos e PDFs:</strong> o aplicativo utiliza o seletor nativo do Android
+          (<em>Android Photo Picker</em> e <em>Storage Access Framework</em>), acessando apenas as imagens ou arquivos
+          PDF que você escolher explicitamente, sem solicitar permissão ampla de acesso à galeria ou à câmera.
+        </li>
+        <li>
+          <strong>Compartilhamento de referências:</strong> ao tocar em compartilhar uma foto ou álbum do
+          <em>Álbum de Referências</em>, o aplicativo concede permissão temporária de leitura via
+          <code>FileProvider</code> apenas ao aplicativo de destino escolhido por você (como WhatsApp, e-mail ou Drive).
+        </li>
+        <li>
+          <strong>Ligação e WhatsApp na aba Equipe:</strong> ao tocar em ligar ou enviar mensagem para um prestador
+          cadastrado por você, o aplicativo apenas abre o discador padrão do Android (<code>tel:</code>) ou o link
+          oficial do WhatsApp (<code>https://wa.me/</code>) com o número digitado por você.
+        </li>
+      </ul>
+
+      <h2>6. Exclusão de Dados e Seus Direitos</h2>
+      <p>Você tem controle total para editar ou excluir seus dados a qualquer momento:</p>
+      <ul>
+        <li>Exclua fotos individuais, tarefas, despesas, materiais, prestadores, etapas ou obras inteiras diretamente pelo aplicativo — os registros do banco e os arquivos de imagem associados são apagados imediatamente do dispositivo;</li>
+        <li>Para remover todos os dados de uma só vez, basta usar a opção <strong>Limpar armazenamento / Limpar dados</strong> nas configurações do Android ou desinstalar o aplicativo.</li>
+      </ul>
+
+      <h2>7. Privacidade de Crianças e Adolescentes</h2>
+      <p>
+        O <strong>Mãos à Obra</strong> é destinado ao gerenciamento de obras e reformas pelo público geral/adulto e não
+        é direcionado a crianças menores de 13 anos. Como não coletamos dados pessoais em servidores, não armazenamos
+        intencionalmente informações de menores.
+      </p>
+
+      <h2>8. Alterações nesta Política</h2>
+      <p>
+        Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias no aplicativo ou
+        adequações legais. A data de vigência exibida no topo desta página indicará sempre a versão mais recente.
+      </p>
+
+      <h2>9. Contato</h2>
+      <p>
+        Em caso de dúvidas, sugestões ou solicitações relacionadas à privacidade do aplicativo <strong>Mãos à Obra</strong>,
+        entre em contato com o desenvolvedor:
+      </p>
+      <div class="contact-box">
+        <strong>Desenvolvedor:</strong> Esdras (Mãos à Obra)<br />
+        <strong>E-mail de suporte:</strong> <a href="mailto:SEU_EMAIL_DE_SUPORTE@exemplo.com">SEU_EMAIL_DE_SUPORTE@exemplo.com</a><br />
+        <strong>Repositório / Projeto:</strong> <a href="https://github.com/esdrasa/maos-a-obra" target="_blank" rel="noopener noreferrer">github.com/esdrasa/maos-a-obra</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Mãos à Obra — Política de Privacidade oficial do aplicativo Android.
+  </footer>
+</body>
+</html>
